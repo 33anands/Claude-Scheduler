@@ -5,7 +5,13 @@ STEPS TO INSTALL:
 
 1. Download the claude-scheduler zip file from the Main branch
 2. Unzip claude-scheduler
-3. Claude Scheduler should automatically open in the top right menu of your Mac
+3. Run:
+
+   osascript -l JavaScript ~/Downloads/ClaudeScheduler.js
+
+   in the terminal
+
+5. Claude Scheduler should automatically open in the top right menu of your Mac
 
 NOTES:
 - Claude Scheduler will only work for Macbooks
