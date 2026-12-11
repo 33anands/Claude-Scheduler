@@ -21,10 +21,11 @@ NOTES:
   
   in the terminal
 
+
 REMEMBER:
 
 Run:
 
 sudo pmset -a disablesleep 0
 
-to turn off disablesleep
+if you ran the terminal command above to turn off disablesleep
